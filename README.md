@@ -132,3 +132,6 @@ The design allows easy future extension to:
 - File-based persistence
 - Database integration
 - REST APIs using Spring Boot
+
+---
+
